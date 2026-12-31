@@ -1,0 +1,563 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background-color: #dbeafe;
+  line-height: 1.6;
+}
+
+/* 1. Navbar */
+.navbar {
+  background-color: #0f172a;
+  color: white;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.logo-life {
+  color: #fff;
+}
+
+.logo-mem {
+  color: #38bdf8;
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-heart {
+  width: 20px;
+  height: 20px;
+  fill: #ef4444;
+  margin: 0 1px;
+}
+
+.navbar nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.navbar nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.navbar nav a:hover {
+  color: #38bdf8;
+}
+
+.dark-btn {
+  margin-left: 20px;
+  padding: 7px 14px;
+  border: 1px solid #38bdf8;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #e0f2fe;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.navbar nav a.nav-login {
+  background-color: #f59e0b;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.navbar nav a.nav-login:hover {
+  background-color: #d97706;
+}
+
+/* 2. Hero Section */
+.hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("../images/Unknown.png");
+  background-size: cover;
+  background-position: center 25%;
+  min-height: 460px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+/* Common Buttons & Sections */
+.btn {
+  display: inline-block;
+  background-color: #f59e0b;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #d97706;
+}
+
+.small-btn {
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.light-bg {
+  background-color: #bfdbfe;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.section-subtitle {
+  color: #555;
+  margin-bottom: 35px;
+}
+
+/* Shared Layout & Card Styles */
+.cards,
+.features,
+.explore-tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cards,
+.features {
+  gap: 24px;
+}
+
+.card,
+.explore-box,
+.feature-box,
+.login-box {
+  background-color: #fff;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.1);
+}
+
+/* Shared Input Styles */
+.explore-form input,
+.login-form input:not([type="checkbox"]) {
+  padding: 11px 12px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.explore-form input:focus,
+.login-form input:not([type="checkbox"]):focus {
+  outline: none;
+  border-color: #0284c7;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+/* Shared Status Message Styles */
+.card-footer .price,
+#exploreMsg,
+#loginMsg {
+  font-weight: bold;
+  color: #0f766e;
+}
+
+/* 3. Suggested Trip Cards */
+.card {
+  width: 310px;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card-body h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+  color: #0f172a;
+}
+
+.duration {
+  font-size: 13px;
+  color: #0284c7;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.trip-thought {
+  font-size: 14px;
+  font-style: italic;
+  color: #334155;
+  background-color: #eff6ff;
+  border-left: 3px solid #0284c7;
+  padding: 10px 12px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+}
+
+.trip-points {
+  padding-left: 18px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #475569;
+}
+
+.trip-points li {
+  margin-bottom: 6px;
+}
+
+.card-footer {
+  margin-top: auto;
+}
+
+.card-footer .price {
+  margin-bottom: 10px;
+}
+
+/* Explore More Box */
+.explore-box {
+  max-width: 978px;
+  margin: 34px auto 0;
+  border-radius: 14px;
+  padding: 28px 26px;
+  border-top: 4px solid #0284c7;
+}
+
+.explore-box h3 {
+  font-size: 24px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.explore-thought {
+  font-size: 15px;
+  color: #475569;
+  font-style: italic;
+  max-width: 640px;
+  margin: 0 auto 20px;
+}
+
+.explore-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  max-width: 560px;
+  margin: 0 auto 18px;
+}
+
+.explore-form input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.explore-tags {
+  gap: 10px;
+}
+
+.tag-btn {
+  background-color: #eff6ff;
+  color: #0369a1;
+  border: 1px solid #bfdbfe;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.tag-btn:hover {
+  background-color: #0284c7;
+  color: #fff;
+}
+
+#exploreMsg {
+  margin-top: 14px;
+  font-size: 14px;
+}
+
+/* 4. Features Section */
+.features {
+  margin-top: 30px;
+}
+
+.feature-box {
+  width: 260px;
+  padding: 24px;
+  border-radius: 10px;
+}
+
+.feature-box h3 {
+  margin-bottom: 8px;
+  color: #0284c7;
+}
+
+.feature-box p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* 5. Login Section */
+.login-box {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.login-info {
+  flex: 1;
+  min-width: 260px;
+  background: linear-gradient(160deg, #0f172a, #0369a1);
+  color: white;
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-info h3 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.login-info p {
+  font-size: 14px;
+  color: #e0f2fe;
+  margin-bottom: 24px;
+}
+
+.info-item {
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.login-form {
+  flex: 1.2;
+  min-width: 290px;
+  padding: 36px 30px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.login-form label {
+  display: block;
+  font-weight: bold;
+  color: #0f172a;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.login-form input:not([type="checkbox"]) {
+  width: 100%;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.login-form label.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: normal;
+  color: #475569;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.forgot-link,
+.signup-text a {
+  color: #0284c7;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.forgot-link:hover,
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+}
+
+#loginMsg {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.signup-text {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13px;
+  color: #475569;
+}
+
+/* 6. Footer */
+.footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* 7. Dark Mode */
+body.dark {
+  background-color: #09090b;
+  color: #e4e4e7;
+}
+
+body.dark .navbar,
+body.dark .footer {
+  background-color: #000000;
+}
+
+body.dark .hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url("../images/Unknown.png");
+}
+
+body.dark .light-bg {
+  background-color: #121216;
+}
+
+body.dark .section-title,
+body.dark .card-body h3,
+body.dark .explore-box h3,
+body.dark .feature-box h3,
+body.dark .login-form label {
+  color: #fafafa;
+}
+
+body.dark .section-subtitle,
+body.dark .explore-thought,
+body.dark .trip-points,
+body.dark .feature-box p,
+body.dark .signup-text,
+body.dark .login-form label.remember-label {
+  color: #a1a1aa;
+}
+
+body.dark .card,
+body.dark .explore-box,
+body.dark .feature-box,
+body.dark .login-box {
+  background-color: #18181b;
+  border: 1px solid #27272a;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+body.dark .login-info {
+  background: linear-gradient(160deg, #000000, #27272a);
+}
+
+body.dark .trip-thought {
+  background-color: #09090b;
+  color: #e4e4e7;
+  border-left-color: #38bdf8;
+}
+
+body.dark .card-footer .price {
+  color: #34d399;
+}
+
+body.dark .explore-form input,
+body.dark .login-form input:not([type="checkbox"]),
+body.dark .tag-btn {
+  background-color: #09090b;
+  border-color: #3f3f46;
+}
+
+body.dark .explore-form input,
+body.dark .login-form input:not([type="checkbox"]) {
+  color: #fafafa;
+}
+
+body.dark .tag-btn {
+  color: #38bdf8;
+}
+
+body.dark .tag-btn:hover {
+  background-color: #0284c7;
+  color: #fff;
+}

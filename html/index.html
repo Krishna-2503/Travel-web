@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeMemories - Travel Website</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <!-- 1. Navbar -->
+    <header class="navbar">
+      <a href="#home" class="logo">
+        <span class="logo-life">Life</span><span class="logo-mem">Mem<svg class="logo-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" /></svg>ries</span>
+      </a>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#suggested-trips">Suggested Trips</a>
+        <a href="#explore">Explore</a>
+        <a href="#features">Why Us</a>
+        <button id="darkModeBtn" class="dark-btn">🌙 Dark</button>
+        <a href="#login" class="nav-login">Login</a>
+        
+      </nav>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero">
+      <h1>Explore the World With Us</h1>
+      <p>Discover beautiful places, easy trips, and unforgettable memories.</p>
+      <a href="#suggested-trips" class="btn">See Suggested Trips</a>
+    </section>
+
+    <!-- 3. Suggested Trips Section -->
+    <section id="suggested-trips" class="section">
+      <h2 class="section-title">Suggested Trips</h2>
+      <p class="section-subtitle">
+        Handpicked journeys and little thoughts to inspire your next escape
+      </p>
+
+      <div class="cards">
+        <!-- Trip 1 -->
+        <div class="card">
+          <img src="../images/goa.jpg" alt="Goa sunset beach" class="card-img" />
+          <div class="card-body">
+            <h3>Goa</h3>
+            <p class="duration">3 Days / 2 Nights</p>
+            <p class="trip-thought">
+              "Slow down by the waves — Goa reminds you to pause, breathe, and enjoy simple sunsets."
+            </p>
+            <ul class="trip-points">
+              <li>Golden evening walks on peaceful beaches</li>
+              <li>Fresh coastal food and cozy beach cafes</li>
+              <li>Perfect mix of relaxing days and fun nights</li>
+            </ul>
+            <div class="card-footer">
+              <p class="price">From ₹9,999</p>
+              <button class="btn small-btn">Plan This Trip</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 2 -->
+        <div class="card">
+          <img src="../images/manali.jpg" alt="Manali snow-capped mountains" class="card-img" />
+          <div class="card-body">
+            <h3>Manali</h3>
+            <p class="duration">4 Days / 3 Nights</p>
+            <p class="trip-thought">
+              "Sometimes the best therapy is cold mountain air, warm chai, and views that quiet your mind."
+            </p>
+            <ul class="trip-points">
+              <li>Wake up to snow-capped Himalayan peaks</li>
+              <li>Calm pine forests and scenic valley trails</li>
+              <li>Great balance of peaceful rest and adventure</li>
+            </ul>
+            <div class="card-footer">
+              <p class="price">From ₹12,499</p>
+              <button class="btn small-btn">Plan This Trip</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trip 3 -->
+        <div class="card">
+          <img src="../images/jaipur.jpg" alt="Hawa Mahal in Jaipur" class="card-img" />
+          <div class="card-body">
+            <h3>Jaipur</h3>
+            <p class="duration">3 Days / 2 Nights</p>
+            <p class="trip-thought">
+              "Every corner tells a story — where royal history meets warm smiles and colorful streets."
+            </p>
+            <ul class="trip-points">
+              <li>Sunrise views from historic hilltop forts</li>
+              <li>Vibrant bazaars full of local crafts</li>
+              <li>Rich Rajasthani food and timeless culture</li>
+            </ul>
+            <div class="card-footer">
+              <p class="price">From ₹7,999</p>
+              <button class="btn small-btn">Plan This Trip</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Explore More Suggestion Option -->
+      <div id="explore" class="explore-box">
+        <h3>🧭 Where Do You Want to Explore Next?</h3>
+        <p class="explore-thought">
+          Have another place in mind? Type a destination or pick a suggestion below — every great
+          journey starts with a little curiosity.
+        </p>
+
+        <form id="exploreForm" class="explore-form">
+          <input
+            type="text"
+            id="exploreInput"
+            placeholder="Type a city or place (e.g., Kerala, Ladakh, Shimla...)"
+          />
+          <button type="submit" id="exploreBtn" class="btn">Explore</button>
+        </form>
+
+        <div class="explore-tags">
+          <button type="button" class="tag-btn">Kerala</button>
+          <button type="button" class="tag-btn">Ladakh</button>
+          <button type="button" class="tag-btn">Rishikesh</button>
+          <button type="button" class="tag-btn">Kashmir</button>
+          <button type="button" class="tag-btn">Andaman</button>
+        </div>
+
+        <p id="exploreMsg"></p>
+      </div>
+    </section>
+
+    <!-- 4. Why Travel With Us Section -->
+    <section id="features" class="section light-bg">
+      <h2 class="section-title">Why Travel With Us?</h2>
+
+      <div class="features">
+        <div class="feature-box">
+          <h3>💰 Best Prices</h3>
+          <p>Budget-friendly packages with no hidden fees.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>🧭 Local Guides</h3>
+          <p>Friendly guides who know every hidden spot.</p>
+        </div>
+
+        <div class="feature-box">
+          <h3>⚡ Easy Booking</h3>
+          <p>Plan and book your trip in just a few minutes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Login Section -->
+    <section id="login" class="section">
+      <h2 class="section-title">Login</h2>
+      <p class="section-subtitle">
+        Sign in to view saved trips and manage your bookings
+      </p>
+
+      <div class="login-box">
+        <!-- Left Info Panel -->
+        <div class="login-info">
+          <h3>Welcome Back!</h3>
+          <p>
+            Log in to your LifeMemories account and continue planning your next getaway.
+          </p>
+
+          <div class="info-item">❤️ Save your favorite destinations</div>
+          <div class="info-item">⚡ Faster trip booking</div>
+          <div class="info-item">🎁 Access member-only deals</div>
+        </div>
+
+        <!-- Right Login Panel -->
+        <form id="loginForm" class="login-form">
+          <div class="form-group">
+            <label for="loginUsername">Username</label>
+            <input type="text" id="loginUsername" placeholder="Enter your username" />
+          </div>
+
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" placeholder="you@example.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" placeholder="Enter your password" />
+          </div>
+
+          <div class="login-options">
+            <label class="remember-label">
+              <input type="checkbox" id="rememberMe" />
+              Remember me
+            </label>
+            <a href="#login" class="forgot-link">Forgot password?</a>
+          </div>
+
+          <button type="submit" id="loginBtn" class="btn submit-btn">Login</button>
+          <p id="loginMsg"></p>
+
+          <p class="signup-text">
+            Don't have an account? <a href="#login">Sign up</a>
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 6. Footer -->
+    <footer class="footer">
+      <p>© 2026 LifeMemories Travel. Made for learning HTML &amp; CSS.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>
