@@ -1,64 +1,76 @@
-# 🌍 Travel Web
+# 🌍 Travel Web – Explore the World
 
-### ✈️ Explore the World, One Destination at a Time!
+Welcome to **Travel Web**! ✈️
 
-A visually appealing **Single Page Travel Website** created to showcase beautiful destinations and provide an engaging browsing experience. Built with a focus on clean design, attractive layouts, and simple navigation.
+Travel Web is a travel and tourism website project created using HTML, CSS, and JavaScript. It provides a web-based travel experience with an organized design and travel-related content.
 
----
+## 🚀 Live Website
 
-## ✨ Features
+### 🌐 Visit My Website
 
-- 🌎 Beautiful travel destination showcase
-- 🎨 Attractive and modern UI design
-- 🧭 Simple and smooth navigation
-- 📱 Single-page website layout
-- ⚡ Interactive elements using JavaScript
+👉 **[Click Here to Open Travel Web](https://krishna-2503.github.io/Travel-web/)**
 
-## 🛠️ Tech Stack
+## 📸 About the Project
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Structure |
-| CSS3 | Styling & Layout |
-| JavaScript | Interactivity |
+Travel Web is designed to provide visitors with a simple and engaging website experience related to travel and tourism.
 
-## 🚀 How to Run
+## 🛠️ Technologies Used
 
-**1. Clone the repository**
+- HTML5 – Website structure
+- CSS3 – Styling and layout
+- JavaScript – Interactive functionality
 
-```bash
-git clone https://github.com/Krishna-2503/Travel-web.git
+## 📁 Project Structure
+
+```text
+Travel-web/
+│
+├── css/
+│   └── CSS files
+│
+├── html/
+│   └── index.html
+│
+├── images/
+│   └── Website images
+│
+├── js/
+│   └── JavaScript files
+│
+├── index.html
+│
+└── README.md
 ```
 
-**2. Open the project folder**
+## 💻 How to Run the Project
 
-```bash
-cd Travel-web
-```
+1. Clone the repository:
 
-**3. Run the website**
+   ```bash
+   git clone https://github.com/Krishna-2503/Travel-web.git
+   ```
 
-Open `index.html` in your browser.
+2. Open the downloaded project folder.
+3. Open `index.html` in your browser or open `html/index.html` to view the main webpage.
 
-You can also open the project in VS Code and use the Live Server extension.
+## 🌐 Deployment
 
-## 🔮 Future Improvements
+This project is deployed using **GitHub Pages**.
 
-- Make the website fully responsive.
-- Add more exciting destinations.
-- Improve animations and interactions.
-- Enhance the overall user experience.
+Live URL:
 
----
+https://krishna-2503.github.io/Travel-web/
 
 ## 👨‍💻 Author
 
-**Krishna Agarwal**
+**Krishna**
 
-[GitHub Profile](https://github.com/Krishna-2503)
+GitHub Profile: [Krishna-2503](https://github.com/Krishna-2503)
+
+Project Repository: [Travel-web](https://github.com/Krishna-2503/Travel-web)
 
 ---
 
-⭐ **If you like this project, don't forget to give it a star!**
+⭐ If you like this project, feel free to explore it!
 
-*Made with ❤️ and lots of creativity.*
+**Thank you for visiting Travel Web!** 🌍✈️
